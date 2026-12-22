@@ -6,6 +6,7 @@ on:
       build-version:
         required: false
         type: string
+  workflow_dispatch:
 
 permissions:
   contents: read
